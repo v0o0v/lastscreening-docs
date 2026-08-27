@@ -1,0 +1,10 @@
+theme: jekyll-theme-cayman
+title: 마지막 상영 공개 문서
+description: The Last Screening — 개인정보처리방침 / Privacy Policy
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
+include:
+  - README.md
