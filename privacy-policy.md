@@ -4,126 +4,178 @@ title: Privacy Policy
 
 # Privacy Policy — The Last Screening
 
-**Effective**: 27 August 2026
-**Last revised**: 27 August 2026
+**Effective**: 10 September 2026
+**Last revised**: 10 September 2026
 **Application**: The Last Screening (마지막 상영) · `com.lastscreening.app`
 
 ---
 
 ## In short
 
-**This app collects nothing.**
+The game has no account, sign-in, in-app purchase, player-to-player feature, or game
+server. Save data and settings are stored locally on the device.
 
-There is no account, no sign-in, and no server. No analytics, no advertising. Your
-save file and your settings live on your device and are never transmitted anywhere.
-Delete the app and they go with it.
+The Android release offers an optional rewarded advertisement when a player requests
+additional hints after the initial free hints. There are no automatic interstitial,
+banner, or mid-roll advertisements. A rewarded advertisement is requested only after
+the player chooses the hint action.
 
-The sections below say the same thing in the detail a privacy policy is expected to
-carry.
+The game operator does not run its own analytics or advertising database. The
+Google Mobile Ads SDK and Google User Messaging Platform (UMP) SDK are bundled for
+the optional rewarded hint feature. Google may process data as described in section 4,
+subject to the user's consent choices, region, ad request, and Google's policies.
 
 ---
 
 ## 1. Scope
 
-The Last Screening is a single-player, offline adventure game. It has no
-player-to-player interaction, no in-app purchases, and no advertising.
+This policy applies to The Last Screening on Android, package
+`com.lastscreening.app`. The web build does not request rewarded advertisements.
 
-## 2. Information we collect
+---
 
-We collect **no personal information of any kind**.
+## 2. Information handled by the game
 
-| Category | Status |
-|---|---|
-| Name, email, phone number | Not collected |
-| Account credentials | Not applicable — there is no account system |
-| Device or advertising identifiers (AAID) | Not collected |
-| Location | Not collected |
-| Usage or analytics data | Not collected |
-| Payment information | Not applicable — there are no purchases |
-| Contacts, photos, microphone, camera | Never accessed |
-
-The only Android permission the app declares is `INTERNET`, used to load the game's
-own bundled resources. It is not used to transmit anything about you.
-
-## 3. Data stored on your device
-
-The app writes the following to your device, and only to your device:
+The game itself stores the following on the device:
 
 | Data | Contents | Location |
 |---|---|---|
-| Save data | Progress, inventory, journal entries, endings you have reached | App storage on the device (localStorage) |
-| Preferences | Language, music and effects volume, subtitle size, speed and backing | App storage on the device (localStorage) |
+| Save data | Progress, inventory, journal entries, and endings reached | App storage on the device (`localStorage`) |
+| Preferences | Language, music and effects volume, subtitle size, speed, and backing | App storage on the device (`localStorage`) |
 
-None of this identifies you, and none of it is transmitted — to us or to anyone else.
-We have no mechanism for reading it.
+The game operator has no account system, game server, or mechanism to read these
+values remotely. Android automatic backup may include them in the user's own Google
+account backup when that operating-system feature is enabled; we do not have access to
+that backup.
 
-Uninstalling the app removes this data. You can also overwrite an individual save slot
-from inside the game by starting a new one.
+---
 
-**Android automatic backup.** If Android's automatic backup is enabled on your device,
-the data above may be included in your own Google account backup. That is an operating
-system feature and Google's privacy policy governs it. We do not have access to those
-backups. You can turn the feature off in your device settings.
+## 3. Optional rewarded advertising
 
-## 4. Sharing
+When the player's free hint credits have been used, the player may choose to watch one
+rewarded advertisement to receive three hint credits. The hint currently requested
+uses one credit. If an advertisement cannot be loaded, is dismissed before completion,
+or otherwise fails, the current hint is provided for free and the game remains
+playable. Re-reading the same hint is free.
 
-Because we collect nothing, **there is nothing to share.** No data is sold,
-transferred, or disclosed to any third party.
+The game does not start an advertisement automatically and does not use interstitial,
+banner, or mid-roll placements.
 
-## 5. Processors and subcontractors
+---
 
-None. No third-party service processes data on our behalf.
+## 4. Data processed by Google Mobile Ads
 
-## 6. International transfers
+The Google Mobile Ads SDK documentation states that the SDK may automatically collect
+and share the following data types for advertising, analytics, and fraud-prevention
+purposes:
 
-None. No data leaves your device, so none crosses a border.
+| Category | Examples and purpose |
+|---|---|
+| IP address | Used to deliver ads and may be used to estimate the device's general location |
+| User product interactions | App launch, taps, and video views |
+| Diagnostic information | SDK/app performance information, such as launch time, hang rate, and energy usage |
+| Device and account identifiers | Android advertising ID, App Set ID, and, where applicable, other identifiers related to signed-in accounts on the device |
 
-## 7. Retention
+Google states that this data is encrypted in transit using TLS. The exact data
+processing and ad personalization can vary by consent choice, applicable law, region,
+device settings, ad request, and Google SDK configuration. The game operator does not
+receive the advertising identifiers or the ad reports as a separate game profile.
 
-We retain no personal information. The on-device data in section 3 remains on your
-device until you remove it, and it is under your control the entire time.
+The Android app declares `INTERNET` so that the optional ad SDK can communicate with
+its service. The ad SDK may also contribute its own permissions and components to the
+merged Android manifest.
+
+For the source of this disclosure and Google's current handling details, see
+[Google Play data disclosure for the Mobile Ads SDK](https://developers.google.com/admob/android/privacy/play-data-disclosure).
+
+---
+
+## 5. Consent and privacy choices
+
+The UMP SDK requests an updated consent state when the Android app starts and displays
+any message required for the user's region before an ad request. The app checks whether
+an ad may be requested. If consent is unavailable, the hint remains free and no
+rewarded ad is requested.
+
+Where Google requires a privacy-options entry point, the app exposes **Ad privacy
+options** in its settings. The user can revisit or change the available choices there;
+future ad requests follow the resulting UMP state. A temporary network failure does
+not block the game. The consent form itself remains available until the user completes
+or closes it.
+
+See [Google's UMP Android setup documentation](https://developers.google.com/admob/android/privacy)
+for the SDK behavior and consent requirements.
+
+---
+
+## 6. Third parties and sharing
+
+The game operator does not sell or share the local save data with third parties. The
+optional advertising feature sends the ad request to Google Mobile Ads, which may
+collect and share the categories in section 4 with Google and its advertising
+partners as needed to provide, measure, and protect the service. Google's own
+privacy terms apply to that processing:
+
+- [Google Privacy Policy](https://policies.google.com/privacy)
+- [Google Ads policies and privacy resources](https://support.google.com/admob/topic/2936214)
+
+---
+
+## 7. International processing and retention
+
+Google may process advertising data in countries outside the user's country. Google
+sets the retention periods for data processed by its services according to its
+policies and product settings; the game operator does not control or have access to
+those service records. See [Google's Privacy Policy](https://policies.google.com/privacy)
+for the current details.
+
+Local save data remains on the device until the user overwrites it, clears app data,
+or uninstalls the app. Android backup behavior is controlled by the operating system
+and the user's Google account settings.
+
+---
 
 ## 8. Your rights
 
 Depending on where you live, you may have rights of access, correction, deletion,
-portability, or restriction of processing — including under the GDPR and the CCPA.
-Since we hold no data about you, there is nothing for us to produce, correct, or erase
-on your behalf.
+portability, objection, or restriction of processing. Requests about data processed by
+Google's advertising services may need to be directed to Google through the controls
+and contacts described in [Google's Privacy Policy](https://policies.google.com/privacy).
 
-The on-device data in section 3 can be deleted entirely by you, at any time, by
-uninstalling the app.
+For questions about the game, contact us using section 9. We will respond within
+30 days where applicable. Local save data can be deleted by the user at any time by
+clearing app data or uninstalling the app.
 
-For any question about this policy, write to the address in section 9. We answer
-within 30 days.
+---
 
 ## 9. Contact
 
 - Developer: OE (오이)
-- Email: **v0o0v2@gmail.com**
+- Email: **haruquizcenter@gmail.com**
 
-## 10. Security
+---
 
-The app stores and transmits no personal information, so there is no personal
-information to breach. This is not an after-the-fact safeguard: it is the result of
-deciding, at design time, not to collect anything.
+## 10. Children
 
-## 11. Children
+This app is not directed at children. Its Google Play target age is 13 and over. We
+do not knowingly create an account or game profile for a child. Parents or guardians
+with questions about the optional advertising feature can contact us using section 9.
 
-This app is not directed at children. Its target age on Google Play is 13 and over. We
-collect no personal information from anyone, and therefore none from children. We do
-not knowingly hold data about a child under 13.
+---
 
-## 12. Advertising and identifiers
+## 11. Security
 
-This app **contains no advertising.** No advertising SDK is bundled, and the
-advertising identifier (AAID) is never requested or used. The app manifest does not
-declare the `com.google.android.gms.permission.AD_ID` permission.
+Local game data stays in the app's device storage. Google states that data handled by
+the Mobile Ads SDK is encrypted in transit using TLS. No security measure can remove
+all risk, so users should keep Android and Google account settings up to date.
 
-## 13. Changes to this policy
+---
 
-If this policy changes, we will publish the change and its effective date on this page
-at least 7 days beforehand — and at least 30 days beforehand for changes that
-materially affect your rights.
+## 12. Changes to this policy
+
+We will publish changes and their effective date on this page. If a change materially
+affects the way the app handles data or advertising, we will provide advance notice
+where required by applicable law and platform policy.
 
 ---
 
