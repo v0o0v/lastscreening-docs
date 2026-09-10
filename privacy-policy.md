@@ -25,6 +25,13 @@ Google Mobile Ads SDK and Google User Messaging Platform (UMP) SDK are bundled f
 the optional rewarded hint feature. Google may process data as described in section 4,
 subject to the user's consent choices, region, ad request, and Google's policies.
 
+## Revision history
+
+- **10 September 2026**: Added the optional rewarded hint advertisement and UMP
+  consent/privacy-options flow. This version supersedes the 27 August 2026 policy,
+  which described the pre-ad build.
+- **27 August 2026**: Initial public policy for the no-ad build.
+
 ---
 
 ## 1. Scope
